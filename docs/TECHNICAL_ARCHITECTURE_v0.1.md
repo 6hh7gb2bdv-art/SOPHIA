@@ -1,11 +1,11 @@
 # SOPHIA — Architecture technique v0.1
 
-- Statut : proposition soumise à validation
+- Statut : architecture v0.1 validée par l'utilisateur le 3 décembre 2026
 - Date : 3 décembre 2026
 - Portée : socle technique initial du MVP
 - Référentiel : Feuille de route maître v1.0, architecture fonctionnelle v1 et architecture pédagogique v0.1
 
-> Ce document constitue une proposition d'architecture. Sa présence dans le dépôt ne signifie pas que les décisions ci-dessous ont été approuvées. Aucun code applicatif ne doit être développé avant validation explicite.
+> L'utilisateur a validé cette architecture v0.1 dans son ensemble le 3 décembre 2026. Les décisions T-01 à T-10 sont donc retenues comme socle de référence pour la suite. Cette validation ne vaut pas preuve d'implémentation, de déploiement ou de réussite des tests.
 
 ## 1. Objectifs et contraintes
 
@@ -271,16 +271,16 @@ Cet ordre ne déclenche pas automatiquement la phase de développement. Il const
 
 | ID | Décision | Proposition v0.1 | Validation |
 |---|---|---|---|
-| T-01 | Stack frontend | React + TypeScript strict + Vite | En attente |
-| T-02 | Routage | React Router | En attente |
-| T-03 | Styles | CSS variables et CSS natif, sans Tailwind initialement | En attente |
-| T-04 | Tests | Vitest, Testing Library et Playwright | En attente |
-| T-05 | Qualité | ESLint, Prettier et typecheck | En attente |
-| T-06 | Persistance MVP | Supabase recommandé ; IndexedDB seulement comme prototype transitoire si nécessaire | En attente |
-| T-07 | Hébergement | Vercel ou Netlify à comparer ; frontend séparé du backend | En attente |
-| T-08 | Git | main + develop + feature branches, PR et CI | En attente |
-| T-09 | CI | GitHub Actions, lint + types + tests + build | En attente |
-| T-10 | Sécurité | RLS, stockage privé, secrets hors client, export/suppression | En attente |
+| T-01 | Stack frontend | React + TypeScript strict + Vite | Validée |
+| T-02 | Routage | React Router | Validée |
+| T-03 | Styles | CSS variables et CSS natif, sans Tailwind initialement | Validée |
+| T-04 | Tests | Vitest, Testing Library et Playwright | Validée |
+| T-05 | Qualité | ESLint, Prettier et typecheck | Validée |
+| T-06 | Persistance MVP | Supabase recommandé ; IndexedDB seulement comme prototype transitoire si nécessaire | Validée |
+| T-07 | Hébergement | Vercel ou Netlify à comparer ; frontend séparé du backend | Validée comme principe ; fournisseur précis à choisir avant déploiement |
+| T-08 | Git | main + develop + feature branches, PR et CI | Validée |
+| T-09 | CI | GitHub Actions, lint + types + tests + build | Validée |
+| T-10 | Sécurité | RLS, stockage privé, secrets hors client, export/suppression | Validée |
 
 ## 16. Critères d'acceptation de sortie de Phase 5
 
@@ -299,4 +299,4 @@ Aucune de ces conditions ne doit être considérée comme accomplie du seul fait
 
 ## Historique
 
-- v0.1 — 3 décembre 2026 : première proposition structurée, soumise à validation utilisateur.
+- v0.1 — 3 décembre 2026 : première proposition structurée, validée par l'utilisateur le 3 décembre 2026.
