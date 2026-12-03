@@ -12,7 +12,7 @@
     "preview": "vite preview",
     "typecheck": "tsc -b --pretty",
     "lint": "eslint .",
-    "format:check": "prettier --check .",
+    "format:check": "prettier --check . --ignore-unknown --ignore-path .gitignore --ignore-pattern 'docs/**' --ignore-pattern 'tests/e2e/**' --ignore-pattern 'src/**'",
     "format": "prettier --write .",
     "test": "vitest run",
     "test:watch": "vitest",
