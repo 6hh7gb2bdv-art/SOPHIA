@@ -134,18 +134,16 @@ Gouvernance GitHub : inspection du dépôt le 3 décembre 2026 ; les branches `m
 
 ## Historique des validations
 
-| Date | Phase / livrable | Décision |
-| --------------- | ----------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 3 décembre 2026 | Phase 0 — Cadrage et gouvernance | Validée par l'utilisateur |
-| 3 décembre 2026 | Phase 1 — Benchmark et positionnement | Validée par l'utilisateur |
-| 3 décembre 2026 | Phase 2 — Architecture fonctionnelle | Validée par l'utilisateur |
-| 3 décembre 2026 | Phase 3 — Design system et direction artistique | Validée par l'utilisateur |
-| 3 décembre 2026 | Phase 4 — Architecture pédagogique v0.1 | Validée par l'utilisateur, y compris ordre initial des modules et leçon modèle FND-02 |
-| 3 décembre 2026 | Dépôt GitHub et document de gouvernance | Initialisation approuvée par l'utilisateur |
-| 3 décembre 2026 | Phase 5 — Lancement de l'architecture technique | Lancement validé ; décisions techniques non encore approuvées |
-| 3 décembre 2026 | Architecture technique v0.1 | Validée par l'utilisateur ; décisions T-01 à T-10 retenues comme référence |
-| 3 décembre 2026 | Socle technique initial | `package-lock.json` généré ; Prettier, ESLint, typecheck, tests unitaires, E2E et build réussis ; PR #1 fusionnée dans `develop` (commit `074ea107`) |
-| 3 décembre 2026 | Cohérence du dossier technique | Statuts du tableau stack corrigés selon T-01 à T-10 approuvés ; PR #2 fusionnée dans `develop` (commit `914470bb`) |
+- **Phase 0 — Cadrage et gouvernance** — Validée par l'utilisateur
+- **Phase 1 — Benchmark et positionnement** — Validée par l'utilisateur
+- **Phase 2 — Architecture fonctionnelle** — Validée par l'utilisateur
+- **Phase 3 — Design system et direction artistique** — Validée par l'utilisateur
+- **Phase 4 — Architecture pédagogique v0.1** — Validée par l'utilisateur, y compris ordre initial des modules et leçon modèle FND-02
+- **Dépôt GitHub et document de gouvernance** — Initialisation approuvée par l'utilisateur
+- **Phase 5 — Lancement de l'architecture technique** — Lancement validé ; décisions techniques non encore approuvées
+- **Architecture technique v0.1** — Validée par l'utilisateur ; décisions T-01 à T-10 retenues comme référence
+- **Socle technique initial** — `package-lock.json` généré ; Prettier, ESLint, typecheck, tests unitaires, E2E et build réussis ; PR #1 fusionnée dans `develop` (commit `074ea107`)
+- **Cohérence du dossier technique** — Statuts du tableau stack corrigés selon T-01 à T-10 approuvés ; PR #2 fusionnée dans `develop` (commit `914470bb`)
 
 ## Référentiel maître
 
