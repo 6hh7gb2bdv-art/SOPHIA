@@ -34,15 +34,15 @@ Boucle centrale visée pour le MVP : apprendre → construire → mémoriser →
 
 ## État des phases
 
-| Phase | Intitulé                                                  | État                                                                    |
-| ----- | --------------------------------------------------------- | ----------------------------------------------------------------------- |
+| Phase | Intitulé | État |
+| ----- | -------- | ---- |
 | 0     | Cadrage et gouvernance                                    | Validée                                                                 |
 | 1     | Benchmark et positionnement                               | Validée                                                                 |
 | 2     | Architecture fonctionnelle                                | Validée                                                                 |
 | 3     | Design system et direction artistique                     | Validée                                                                 |
 | 4     | Architecture pédagogique                                  | Validée le 3 décembre 2026                                              |
-| 5     | Architecture technique et dépôt                           | Active — socle frontend intégré ; persistance et sécurité à implémenter |
-| 6–10  | Construction MVP, extension, stabilisation et publication | À venir                                                                 |
+| 5     | Architecture technique et dépôt | Active — socle frontend intégré ; persistance et sécurité à implémenter |
+| 6–10  | Construction MVP, extension, stabilisation et publication | À venir |
 
 **Phase active : Phase 5 — Architecture technique et dépôt.** Le socle frontend initial est intégré dans `develop` ; les travaux de persistance, de sécurité et de préparation au déploiement restent ouverts.
 
