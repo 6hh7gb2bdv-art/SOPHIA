@@ -128,7 +128,9 @@ Les décisions d'architecture v0.1 sont validées et le socle frontend est maint
 
 Points encore ouverts pour sortir de Phase 5 : implémentation du backend Supabase, migrations initiales, authentification, politiques RLS et tests d'isolation entre utilisateurs ; choix du fournisseur d'hébergement frontend ; préparation des environnements preview/production. Aucun déploiement n'est réputé réalisé.
 
-Signal de dépendances : l'installation npm a signalé 3 vulnérabilités (1 modérée, 2 critiques). Leur détail et leur remédiation restent à examiner ; aucune mise à jour forcée de dépendances n'a été appliquée.
+Audit des dépendances : un signal npm antérieur indiquait 3 vulnérabilités (1 modérée, 2 critiques). Leur inventaire exact et leur remédiation restent à faire ; aucune mise à jour automatique ou forcée n'a été appliquée. Cet audit doit être exécuté et documenté avant clôture de Phase 5.
+
+Gouvernance GitHub : inspection du dépôt le 3 décembre 2026 ; les branches `main` et `develop` ne disposent pas de protection active ni de contrôles requis. La protection de `main` est donc une action opérationnelle encore ouverte ; définir et activer les règles (PR obligatoire, CI requise, interdiction de push direct) depuis les paramètres GitHub avant le premier jalon stable.
 
 ## Historique des validations
 
@@ -143,6 +145,7 @@ Signal de dépendances : l'installation npm a signalé 3 vulnérabilités (1 mod
 | 3 décembre 2026 | Phase 5 — Lancement de l'architecture technique | Lancement validé ; décisions techniques non encore approuvées                                                                                        |
 | 3 décembre 2026 | Architecture technique v0.1                     | Validée par l'utilisateur ; décisions T-01 à T-10 retenues comme référence                                                                           |
 | 3 décembre 2026 | Socle technique initial                         | `package-lock.json` généré ; Prettier, ESLint, typecheck, tests unitaires, E2E et build réussis ; PR #1 fusionnée dans `develop` (commit `074ea107`) |
+| 3 décembre 2026 | Cohérence du dossier technique                  | Statuts du tableau stack corrigés selon T-01 à T-10 approuvés ; PR #2 fusionnée dans `develop` (commit `914470bb`) |
 
 ## Référentiel maître
 
