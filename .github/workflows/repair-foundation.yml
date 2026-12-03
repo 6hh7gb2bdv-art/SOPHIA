@@ -30,7 +30,7 @@ jobs:
       - name: Install dependencies and generate lockfile
         run: npm install
       - name: Format repository
-        run: npx prettier --write .
+        run: npx prettier --write . --ignore-pattern '.github/workflows/**'
       - name: Commit lockfile and formatting
         run: |
           git config user.name "github-actions[bot]"
@@ -41,7 +41,7 @@ jobs:
             git push origin HEAD:feature/technical-foundation
           fi
       - name: Verify formatting
-        run: npx prettier --check .
+        run: npx prettier --check . --ignore-pattern '.github/workflows/**'
       - name: Lint
         run: npm run lint
       - name: Type check
