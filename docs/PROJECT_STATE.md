@@ -114,7 +114,7 @@ Travaux prévus par la feuille de route maître :
 5. Décider séparément de l'hébergement frontend.
 6. Définir migrations, politiques d'accès et données de démonstration.
 
-La feuille de route mentionne React, TypeScript et Vite comme piste de socle ; ce choix reste à confirmer explicitement avant implémentation.
+La stack React, TypeScript strict et Vite a été validée dans l’architecture technique v0.1 (T-01 à T-05) et constitue le socle frontend implémenté.
 
 **Lancement de Phase 5 validé le 3 décembre 2026.** Cette validation autorise la préparation du dossier d'architecture technique v0.1 ; elle ne vaut pas validation anticipée des choix techniques qui y seront proposés.
 
