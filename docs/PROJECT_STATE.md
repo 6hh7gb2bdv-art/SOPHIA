@@ -118,7 +118,7 @@ La feuille de route mentionne React, TypeScript et Vite comme piste de socle ; c
 
 **Jalon de sortie :** valider le socle technique, le build, les routes, les tokens, les tests et la stratégie de persistance avant d'ajouter les fonctions métier.
 
-Les décisions d'architecture v0.1 sont validées. Le développement du socle peut être engagé selon l'ordre d'implémentation documenté, sans considérer les critères de sortie de Phase 5 comme déjà accomplis. Aucun déploiement n'est réputé réalisé.
+Les décisions d'architecture v0.1 sont validées. Le socle frontend initial a été publié sur la branche `feature/technical-foundation` et proposé par PR #1 vers `develop`. Il contient le shell React/Vite, les routes, les tokens visuels, les contrôles qualité, des tests de base et un workflow GitHub Actions. La PR n'est pas fusionnée ; les exécutions CI observées ont été annulées ou ont échoué avant la fin des vérifications. Le build, le typecheck et les tests ne sont donc pas encore certifiés. Aucun lockfile npm n'est commité ; le workflow utilise provisoirement `npm install`. Le déploiement n'est pas réalisé.
 
 ## Historique des validations
 
@@ -132,6 +132,7 @@ Les décisions d'architecture v0.1 sont validées. Le développement du socle pe
 | 3 décembre 2026 | Dépôt GitHub et document de gouvernance | Initialisation approuvée par l'utilisateur |
 | 3 décembre 2026 | Phase 5 — Lancement de l'architecture technique | Lancement validé ; décisions techniques non encore approuvées |
 | 3 décembre 2026 | Architecture technique v0.1 | Validée par l'utilisateur ; décisions T-01 à T-10 retenues comme référence |
+| 3 décembre 2026 | Socle technique initial | PR #1 ouverte vers `develop` ; CI inachevée, build non certifié, non déployé |
 
 ## Référentiel maître
 
