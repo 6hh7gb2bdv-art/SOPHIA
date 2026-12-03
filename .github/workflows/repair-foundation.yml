@@ -6,6 +6,8 @@ on:
       - feature/technical-foundation
     paths:
       - .github/workflows/repair-foundation.yml
+      - vitest.config.ts
+      - src/shared/styles/tokens.test.ts
 
 permissions:
   contents: write
@@ -28,7 +30,7 @@ jobs:
         with:
           node-version: 22
       - name: Install dependencies and generate lockfile
-        run: npm install
+        run: npm ci
       - name: Format repository
         run: npx prettier --write .
       - name: Commit lockfile and formatting
