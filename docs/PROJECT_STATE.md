@@ -39,13 +39,13 @@ Boucle centrale visée pour le MVP : apprendre → construire → mémoriser →
 | 1 | Benchmark et positionnement | Validée |
 | 2 | Architecture fonctionnelle | Validée |
 | 3 | Design system et direction artistique | Validée |
-| 4 | Architecture pédagogique | Validation déclarée par l'utilisateur ; livrable détaillé à consigner |
-| 5 | Architecture technique et dépôt | À venir |
+| 4 | Architecture pédagogique | Validée le 3 décembre 2026 |
+| 5 | Architecture technique et dépôt | Active |
 | 6–10 | Construction MVP, extension, stabilisation et publication | À venir |
 
-**Phase active : Phase 4 — Architecture pédagogique.**
+**Phase active : Phase 5 — Architecture technique et dépôt.**
 
-L'utilisateur a explicitement déclaré « VALIDÉ ✅ » après le cadrage de la Phase 4. Toutefois, dans l'historique de travail consigné, le livrable détaillé de cette phase (taxonomie exhaustive, progression, critères de maîtrise, révision, modèle de leçon) n'a pas encore été produit dans le dépôt. Ne pas prétendre qu'il est documenté. La prochaine action est de produire et consigner ce livrable, puis de demander sa validation explicite pour clôturer proprement la Phase 4.
+La Phase 4 est clôturée : l'utilisateur a explicitement validé l'architecture pédagogique v0.1, y compris l'ordre initial des modules et la leçon modèle FND-02. Le document est conservé dans `docs/PEDAGOGICAL_ARCHITECTURE_v0.1.md`.
 
 ## Architecture fonctionnelle validée — six espaces
 
@@ -98,20 +98,36 @@ Palette de départ issue de la transcription de la référence visuelle (à ne p
 
 Hors MVP initial : PAO 00–99 complet, bibliothèques exhaustives et dictionnaires personnels avancés, Dominic/Ben avancés, encodages hybrides, palais 3D, import IA massif de documents, compétition/multijoueur/social, applications natives iOS/Android (web responsive/PWA d'abord).
 
-## Prochain livrable à produire
+## Phase 5 — Architecture technique et dépôt
 
-**Phase 4 — Architecture pédagogique détaillée.**
+**Objectif :** définir un socle technique propre, testable et indépendant.
 
-Contenu attendu :
-1. Taxonomie des techniques et systèmes mnémotechniques.
-2. Progression par niveaux, des fondamentaux à la maîtrise avancée.
-3. Organisation des familles : associations, loci, systèmes numériques, PAO, systèmes alphabétiques, mémorisation compétitive et applications réelles.
-4. Distinction entre principes, méthodes, variantes et systèmes.
-5. Critères de validation des compétences.
-6. Principes de révision et de consolidation.
-7. Modèle type d'une leçon SOPHIA.
+Travaux prévus par la feuille de route maître :
+1. Documenter le README du dépôt.
+2. Définir les branches main, développement et fonctionnalités.
+3. Configurer lint, vérification de types, tests et build dans GitHub Actions.
+4. Choisir la stratégie de persistance : prototype local contrôlé ou Supabase.
+5. Décider séparément de l'hébergement frontend.
+6. Définir migrations, politiques d'accès et données de démonstration.
 
-Critère de clôture : livrable documenté, examiné et validé explicitement par l'utilisateur. Ne pas démarrer la Phase 5 avant cette validation.
+La feuille de route mentionne React, TypeScript et Vite comme piste de socle ; ce choix reste à confirmer explicitement avant implémentation.
+
+**Livrable unique à produire en premier :** dossier d'architecture technique v0.1, avec décisions motivées sur stack, structure logique, persistance, hébergement, modèle de données, sécurité, stratégie de tests et organisation Git.
+
+**Jalon de sortie :** valider le socle technique, le build, les routes, les tokens, les tests et la stratégie de persistance avant d'ajouter les fonctions métier.
+
+Aucun code applicatif ne doit être développé tant que les décisions de cette phase ne sont pas validées.
+
+## Historique des validations
+
+| Date | Phase / livrable | Décision |
+|---|---|---|
+| 3 décembre 2026 | Phase 0 — Cadrage et gouvernance | Validée par l'utilisateur |
+| 3 décembre 2026 | Phase 1 — Benchmark et positionnement | Validée par l'utilisateur |
+| 3 décembre 2026 | Phase 2 — Architecture fonctionnelle | Validée par l'utilisateur |
+| 3 décembre 2026 | Phase 3 — Design system et direction artistique | Validée par l'utilisateur |
+| 3 décembre 2026 | Phase 4 — Architecture pédagogique v0.1 | Validée par l'utilisateur, y compris ordre initial des modules et leçon modèle FND-02 |
+| 3 décembre 2026 | Dépôt GitHub et document de gouvernance | Initialisation approuvée par l'utilisateur |
 
 ## Référentiel maître
 
