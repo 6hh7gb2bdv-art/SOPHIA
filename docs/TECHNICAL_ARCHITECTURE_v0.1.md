@@ -30,15 +30,15 @@ Contraintes de gouvernance :
 
 | Couche                            | Proposition v0.1          | Motif                                                                   | Statut    |
 | --------------------------------- | ------------------------- | ----------------------------------------------------------------------- | --------- |
-| Application web                   | React                     | Écosystème adapté à une interface riche en composants et états          | À valider |
-| Langage                           | TypeScript en mode strict | Réduction des erreurs de typage et contrats explicites                  | À valider |
-| Build et serveur de développement | Vite                      | Outillage léger et rapide pour une SPA                                  | À valider |
-| Styles                            | CSS natif + variables CSS | Contrôle direct du système visuel, sans dépendance de style obligatoire | À valider |
-| Routage                           | React Router              | Routes explicites pour les six espaces et leurs sous-vues               | À valider |
-| Tests unitaires et composants     | Vitest + Testing Library  | Tests proches de l'environnement Vite et tests orientés utilisateur     | À valider |
+| Application web                   | React                     | Écosystème adapté à une interface riche en composants et états          | Validée   |
+| Langage                           | TypeScript en mode strict | Réduction des erreurs de typage et contrats explicites                  | Validée   |
+| Build et serveur de développement | Vite                      | Outillage léger et rapide pour une SPA                                  | Validée   |
+| Styles                            | CSS natif + variables CSS | Contrôle direct du système visuel, sans dépendance de style obligatoire | Validée   |
+| Routage                           | React Router              | Routes explicites pour les six espaces et leurs sous-vues               | Validée   |
+| Tests unitaires et composants     | Vitest + Testing Library  | Tests proches de l'environnement Vite et tests orientés utilisateur     | Validée   |
 | Tests navigateur                  | Playwright                | Parcours bout en bout sur viewport desktop et mobile                    | À valider |
-| Qualité statique                  | ESLint + Prettier         | Analyse et format homogène                                              | À valider |
-| CI                                | GitHub Actions            | Vérifications reproductibles sur chaque changement                      | À valider |
+| Qualité statique                  | ESLint + Prettier         | Analyse et format homogène                                              | Validée   |
+| CI                                | GitHub Actions            | Vérifications reproductibles sur chaque changement                      | Validée   |
 
 ### Décisions de dépendances
 
