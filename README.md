@@ -4,7 +4,7 @@ Application web indépendante pour apprendre et pratiquer l'art de la mémoire.
 
 ## Statut
 
-Le dépôt contient le socle frontend initial de SOPHIA. Les parcours fonctionnels de l'Académie, des palais, des systèmes mnémotechniques, de l'entraînement et des révisions seront ajoutés par étapes selon les documents de référence dans `docs/`.
+Le dépôt contient le socle frontend initial de SOPHIA, intégré dans `develop`. Les parcours fonctionnels de l'Académie, des palais, des systèmes mnémotechniques, de l'entraînement et des révisions seront ajoutés par étapes selon les documents de référence dans `docs/`. Le registre de phase et les décisions validées sont suivis dans `docs/PROJECT_STATE.md`.
 
 ## Stack
 
