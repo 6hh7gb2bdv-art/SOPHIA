@@ -14,7 +14,8 @@ export default function AppShell() {
     <div className="app-shell">
       <aside className="sidebar" aria-label="Navigation principale">
         <NavLink className="brand" to="/" aria-label="SOPHIA — Accueil">
-          <span className="brand-mark">S</span><span>SOPHIA</span>
+          <span className="brand-mark">S</span>
+          <span>SOPHIA</span>
         </NavLink>
         <p className="sidebar-caption">ESPACE DE MÉMOIRE</p>
         <nav className="sidebar-nav">
@@ -23,18 +24,23 @@ export default function AppShell() {
               key={item.to}
               to={item.to}
               end={item.end}
-              className={({ isActive }) => `nav-link${isActive ? ' is-active' : ''}`}
+              className={({ isActive }) =>
+                `nav-link${isActive ? ' is-active' : ''}`
+              }
             >
               {item.label}
             </NavLink>
           ))}
         </nav>
-        <NavLink className="settings-link" to="/settings">Réglages</NavLink>
+        <NavLink className="settings-link" to="/settings">
+          Réglages
+        </NavLink>
       </aside>
       <main className="main-area">
         <header className="mobile-header">
           <NavLink className="brand" to="/">
-            <span className="brand-mark">S</span><span>SOPHIA</span>
+            <span className="brand-mark">S</span>
+            <span>SOPHIA</span>
           </NavLink>
         </header>
         <Outlet />
@@ -45,12 +51,19 @@ export default function AppShell() {
             key={item.to}
             to={item.to}
             end={item.end}
-            className={({ isActive }) => `mobile-nav-link${isActive ? ' is-active' : ''}`}
+            className={({ isActive }) =>
+              `mobile-nav-link${isActive ? ' is-active' : ''}`
+            }
           >
             {item.short}
           </NavLink>
         ))}
-        <NavLink to="/library" className={({ isActive }) => `mobile-nav-link${isActive ? ' is-active' : ''}`}>
+        <NavLink
+          to="/library"
+          className={({ isActive }) =>
+            `mobile-nav-link${isActive ? ' is-active' : ''}`
+          }
+        >
           Plus
         </NavLink>
       </nav>

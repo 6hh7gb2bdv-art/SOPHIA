@@ -10,10 +10,22 @@ export default function App() {
       <Route element={<AppShell />}>
         <Route index element={<HomePage />} />
         <Route path="academy" element={<PlaceholderPage title="Académie" />} />
-        <Route path="palaces" element={<PlaceholderPage title="Mes palais" />} />
-        <Route path="systems" element={<PlaceholderPage title="Atelier des systèmes" />} />
-        <Route path="training" element={<PlaceholderPage title="Entraînement" />} />
-        <Route path="library" element={<PlaceholderPage title="Révisions / Bibliothèque" />} />
+        <Route
+          path="palaces"
+          element={<PlaceholderPage title="Mes palais" />}
+        />
+        <Route
+          path="systems"
+          element={<PlaceholderPage title="Atelier des systèmes" />}
+        />
+        <Route
+          path="training"
+          element={<PlaceholderPage title="Entraînement" />}
+        />
+        <Route
+          path="library"
+          element={<PlaceholderPage title="Révisions / Bibliothèque" />}
+        />
         <Route path="settings" element={<PlaceholderPage title="Réglages" />} />
         <Route path="home" element={<Navigate to="/" replace />} />
         <Route path="*" element={<NotFoundPage />} />

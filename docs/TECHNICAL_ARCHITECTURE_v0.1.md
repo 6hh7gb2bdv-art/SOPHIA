@@ -10,6 +10,7 @@
 ## 1. Objectifs et contraintes
 
 Le socle doit :
+
 - rester indépendant de INES-OS, LifeOS et de tout autre dépôt ;
 - prendre en charge les six espaces fonctionnels validés ;
 - permettre une première version responsive centrée sur la boucle apprendre → construire → mémoriser → réviser ;
@@ -19,6 +20,7 @@ Le socle doit :
 - éviter d'introduire dès le MVP les systèmes avancés explicitement reportés.
 
 Contraintes de gouvernance :
+
 - un livrable principal par étape ;
 - différencier propositions, décisions validées et travaux exécutés ;
 - pas de fonctionnalités métier avant validation du socle ;
@@ -26,17 +28,17 @@ Contraintes de gouvernance :
 
 ## 2. Stack proposée
 
-| Couche | Proposition v0.1 | Motif | Statut |
-|---|---|---|---|
-| Application web | React | Écosystème adapté à une interface riche en composants et états | À valider |
-| Langage | TypeScript en mode strict | Réduction des erreurs de typage et contrats explicites | À valider |
-| Build et serveur de développement | Vite | Outillage léger et rapide pour une SPA | À valider |
-| Styles | CSS natif + variables CSS | Contrôle direct du système visuel, sans dépendance de style obligatoire | À valider |
-| Routage | React Router | Routes explicites pour les six espaces et leurs sous-vues | À valider |
-| Tests unitaires et composants | Vitest + Testing Library | Tests proches de l'environnement Vite et tests orientés utilisateur | À valider |
-| Tests navigateur | Playwright | Parcours bout en bout sur viewport desktop et mobile | À valider |
-| Qualité statique | ESLint + Prettier | Analyse et format homogène | À valider |
-| CI | GitHub Actions | Vérifications reproductibles sur chaque changement | À valider |
+| Couche                            | Proposition v0.1          | Motif                                                                   | Statut    |
+| --------------------------------- | ------------------------- | ----------------------------------------------------------------------- | --------- |
+| Application web                   | React                     | Écosystème adapté à une interface riche en composants et états          | À valider |
+| Langage                           | TypeScript en mode strict | Réduction des erreurs de typage et contrats explicites                  | À valider |
+| Build et serveur de développement | Vite                      | Outillage léger et rapide pour une SPA                                  | À valider |
+| Styles                            | CSS natif + variables CSS | Contrôle direct du système visuel, sans dépendance de style obligatoire | À valider |
+| Routage                           | React Router              | Routes explicites pour les six espaces et leurs sous-vues               | À valider |
+| Tests unitaires et composants     | Vitest + Testing Library  | Tests proches de l'environnement Vite et tests orientés utilisateur     | À valider |
+| Tests navigateur                  | Playwright                | Parcours bout en bout sur viewport desktop et mobile                    | À valider |
+| Qualité statique                  | ESLint + Prettier         | Analyse et format homogène                                              | À valider |
+| CI                                | GitHub Actions            | Vérifications reproductibles sur chaque changement                      | À valider |
 
 ### Décisions de dépendances
 
@@ -113,6 +115,7 @@ Cette arborescence est un point de départ, pas une obligation de créer tous le
 ## 5. Routage et navigation
 
 Routes de premier niveau proposées :
+
 - `/` : Accueil
 - `/academy` : Académie
 - `/palaces` : Mes palais
@@ -129,21 +132,21 @@ Les contrôles de navigation doivent fonctionner au clavier, fournir un état ac
 
 Le modèle suit les entités du cadrage. Les noms ci-dessous sont provisoires et ne constituent pas encore un schéma SQL définitif.
 
-| Entité | Rôle | Relations principales |
-|---|---|---|
-| User / Profile | Compte et préférences | propriétaire des données personnelles |
-| Palace | Palais de mémoire | appartient à un utilisateur ; contient des zones |
-| PalaceZone | Zone / pièce / étape du parcours | appartient à un palais ; ordonne des loci |
-| Locus | Emplacement mémoriel | appartient à une zone ; peut recevoir des placements |
-| MemoryItem | Élément à mémoriser | appartient à un utilisateur ou une collection |
-| LocusPlacement | Association d'un élément à un locus | relie MemoryItem et Locus |
-| MnemonicSystem | Définition d'un système | modèle commun ou variante utilisateur |
-| EncodingEntry | Entrée de codage (lettre, nombre, image…) | appartient à un système |
-| Course / Lesson | Contenu pédagogique | leçon dans un cours |
-| CompetencyProgress | Progression pédagogique | lie profil et compétence |
-| ReviewItem / ReviewEvent | Planification et événements de rappel | appartient à un utilisateur et un élément |
-| TrainingSession / Attempt | Entraînement et résultats | session composée de tentatives |
-| MediaAsset | Image ou média | propriétaire, référence et métadonnées |
+| Entité                    | Rôle                                      | Relations principales                                |
+| ------------------------- | ----------------------------------------- | ---------------------------------------------------- |
+| User / Profile            | Compte et préférences                     | propriétaire des données personnelles                |
+| Palace                    | Palais de mémoire                         | appartient à un utilisateur ; contient des zones     |
+| PalaceZone                | Zone / pièce / étape du parcours          | appartient à un palais ; ordonne des loci            |
+| Locus                     | Emplacement mémoriel                      | appartient à une zone ; peut recevoir des placements |
+| MemoryItem                | Élément à mémoriser                       | appartient à un utilisateur ou une collection        |
+| LocusPlacement            | Association d'un élément à un locus       | relie MemoryItem et Locus                            |
+| MnemonicSystem            | Définition d'un système                   | modèle commun ou variante utilisateur                |
+| EncodingEntry             | Entrée de codage (lettre, nombre, image…) | appartient à un système                              |
+| Course / Lesson           | Contenu pédagogique                       | leçon dans un cours                                  |
+| CompetencyProgress        | Progression pédagogique                   | lie profil et compétence                             |
+| ReviewItem / ReviewEvent  | Planification et événements de rappel     | appartient à un utilisateur et un élément            |
+| TrainingSession / Attempt | Entraînement et résultats                 | session composée de tentatives                       |
+| MediaAsset                | Image ou média                            | propriétaire, référence et métadonnées               |
 
 ### Principes de modélisation
 
@@ -160,12 +163,14 @@ Le modèle suit les entités du cadrage. Les noms ci-dessous sont provisoires et
 Deux options sont ouvertes :
 
 **Option A — Prototype local**
+
 - persistance via IndexedDB ;
 - pas de compte ni synchronisation multi-appareils au départ ;
 - utile pour valider l'expérience locale rapidement ;
 - nécessite ensuite une stratégie de migration et de synchronisation si les comptes deviennent nécessaires.
 
 **Option B — Backend géré**
+
 - Supabase (PostgreSQL, Auth et Storage) ;
 - données synchronisées entre appareils ;
 - règles d'accès au niveau base de données ;
@@ -178,6 +183,7 @@ Cette recommandation reste à approuver. Le choix final dépend notamment du bes
 ## 8. Sécurité et confidentialité
 
 Si Supabase est retenu :
+
 - activer RLS sur toutes les tables contenant des données utilisateur ;
 - écrire des politiques explicites de lecture, création, modification et suppression fondées sur l'identité authentifiée ;
 - vérifier les relations indirectes (palais → zones → loci, item → placement, session → tentatives) pour empêcher l'accès transversal ;
@@ -195,6 +201,7 @@ Les secrets de développement sont dans les variables d'environnement, jamais da
 ## 9. Hébergement
 
 Choix à comparer avant publication :
+
 - Vercel ;
 - Netlify ;
 - hébergement statique équivalent compatible avec Vite.
@@ -218,6 +225,7 @@ Les tests ne doivent pas dépendre de données réelles personnelles. Utiliser d
 ## 11. Git et GitHub
 
 Branches proposées :
+
 - `main` : branche stable ; chaque état doit être publiable.
 - `develop` : intégration des fonctionnalités avant stabilisation.
 - `feature/<nom-court>` : branches de fonctionnalité issues de `develop`.
@@ -225,6 +233,7 @@ Branches proposées :
 - `docs/<nom-court>` : changements documentaires.
 
 Proposition de flux :
+
 1. ouvrir une branche dédiée depuis `develop` ;
 2. faire des commits ciblés avec messages explicites ;
 3. ouvrir une Pull Request vers `develop` ;
@@ -237,6 +246,7 @@ Le workflow peut être simplifié tant que l'équipe est réduite, mais la règl
 ## 12. Intégration continue proposée
 
 Workflow GitHub Actions déclenché sur pull request et push sur branches actives :
+
 1. installer la version LTS de Node définie par le projet ;
 2. installer les dépendances depuis le lockfile ;
 3. exécuter format check ;
@@ -250,6 +260,7 @@ Les E2E peuvent être exécutés sur PR une fois le parcours critique et l'envir
 ## 13. Environnements et migrations
 
 Environnements proposés :
+
 - local : développement sur données fictives ;
 - preview : validation de branches/PR ;
 - production : environnement utilisateur.
@@ -269,22 +280,23 @@ Cet ordre ne déclenche pas automatiquement la phase de développement. Il const
 
 ## 15. Décisions à valider explicitement
 
-| ID | Décision | Proposition v0.1 | Validation |
-|---|---|---|---|
-| T-01 | Stack frontend | React + TypeScript strict + Vite | Validée |
-| T-02 | Routage | React Router | Validée |
-| T-03 | Styles | CSS variables et CSS natif, sans Tailwind initialement | Validée |
-| T-04 | Tests | Vitest, Testing Library et Playwright | Validée |
-| T-05 | Qualité | ESLint, Prettier et typecheck | Validée |
-| T-06 | Persistance MVP | Supabase recommandé ; IndexedDB seulement comme prototype transitoire si nécessaire | Validée |
-| T-07 | Hébergement | Vercel ou Netlify à comparer ; frontend séparé du backend | Validée comme principe ; fournisseur précis à choisir avant déploiement |
-| T-08 | Git | main + develop + feature branches, PR et CI | Validée |
-| T-09 | CI | GitHub Actions, lint + types + tests + build | Validée |
-| T-10 | Sécurité | RLS, stockage privé, secrets hors client, export/suppression | Validée |
+| ID   | Décision        | Proposition v0.1                                                                    | Validation                                                              |
+| ---- | --------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| T-01 | Stack frontend  | React + TypeScript strict + Vite                                                    | Validée                                                                 |
+| T-02 | Routage         | React Router                                                                        | Validée                                                                 |
+| T-03 | Styles          | CSS variables et CSS natif, sans Tailwind initialement                              | Validée                                                                 |
+| T-04 | Tests           | Vitest, Testing Library et Playwright                                               | Validée                                                                 |
+| T-05 | Qualité         | ESLint, Prettier et typecheck                                                       | Validée                                                                 |
+| T-06 | Persistance MVP | Supabase recommandé ; IndexedDB seulement comme prototype transitoire si nécessaire | Validée                                                                 |
+| T-07 | Hébergement     | Vercel ou Netlify à comparer ; frontend séparé du backend                           | Validée comme principe ; fournisseur précis à choisir avant déploiement |
+| T-08 | Git             | main + develop + feature branches, PR et CI                                         | Validée                                                                 |
+| T-09 | CI              | GitHub Actions, lint + types + tests + build                                        | Validée                                                                 |
+| T-10 | Sécurité        | RLS, stockage privé, secrets hors client, export/suppression                        | Validée                                                                 |
 
 ## 16. Critères d'acceptation de sortie de Phase 5
 
 La Phase 5 ne pourra être clôturée qu'après :
+
 - validation explicite des décisions T-01 à T-10 ou de leurs alternatives amendées ;
 - scaffold reproductible ;
 - installation depuis lockfile ;

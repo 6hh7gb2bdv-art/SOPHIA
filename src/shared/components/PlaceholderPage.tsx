@@ -6,7 +6,8 @@ export default function PlaceholderPage({ title }: PlaceholderPageProps) {
       <div className="page-eyebrow">ESPACE SOPHIA</div>
       <h1>{title}</h1>
       <p className="page-intro">
-        Cet espace est défini dans l'architecture fonctionnelle. Son parcours sera construit dans une étape dédiée.
+        Cet espace est défini dans l'architecture fonctionnelle. Son parcours
+        sera construit dans une étape dédiée.
       </p>
     </div>
   )
