@@ -36,7 +36,7 @@ Contraintes de gouvernance :
 | Styles                            | CSS natif + variables CSS | Contrôle direct du système visuel, sans dépendance de style obligatoire | Validée   |
 | Routage                           | React Router              | Routes explicites pour les six espaces et leurs sous-vues               | Validée   |
 | Tests unitaires et composants     | Vitest + Testing Library  | Tests proches de l'environnement Vite et tests orientés utilisateur     | Validée   |
-| Tests navigateur                  | Playwright                | Parcours bout en bout sur viewport desktop et mobile                    | À valider |
+| Tests navigateur                  | Playwright                | Parcours bout en bout sur viewport desktop et mobile                    | Validée   |
 | Qualité statique                  | ESLint + Prettier         | Analyse et format homogène                                              | Validée   |
 | CI                                | GitHub Actions            | Vérifications reproductibles sur chaque changement                      | Validée   |
 
