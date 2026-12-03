@@ -30,6 +30,8 @@ npm ci
 npm run dev
 ```
 
+Les dépendances sont verrouillées dans `package-lock.json`. Utiliser `npm ci` pour reproduire exactement l'installation validée par la CI.
+
 ## Vérifications
 
 ```bash
