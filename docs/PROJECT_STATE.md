@@ -34,15 +34,15 @@ Boucle centrale visée pour le MVP : apprendre → construire → mémoriser →
 
 ## État des phases
 
-| Phase | Intitulé                                                  | État                                         |
-| ----- | --------------------------------------------------------- | -------------------------------------------- |
-| 0     | Cadrage et gouvernance                                    | Validée                                      |
-| 1     | Benchmark et positionnement                               | Validée                                      |
-| 2     | Architecture fonctionnelle                                | Validée                                      |
-| 3     | Design system et direction artistique                     | Validée                                      |
-| 4     | Architecture pédagogique                                  | Validée le 3 décembre 2026                   |
+| Phase | Intitulé                                                  | État                                                                    |
+| ----- | --------------------------------------------------------- | ----------------------------------------------------------------------- |
+| 0     | Cadrage et gouvernance                                    | Validée                                                                 |
+| 1     | Benchmark et positionnement                               | Validée                                                                 |
+| 2     | Architecture fonctionnelle                                | Validée                                                                 |
+| 3     | Design system et direction artistique                     | Validée                                                                 |
+| 4     | Architecture pédagogique                                  | Validée le 3 décembre 2026                                              |
 | 5     | Architecture technique et dépôt                           | Active — socle frontend intégré ; persistance et sécurité à implémenter |
-| 6–10  | Construction MVP, extension, stabilisation et publication | À venir                                      |
+| 6–10  | Construction MVP, extension, stabilisation et publication | À venir                                                                 |
 
 **Phase active : Phase 5 — Architecture technique et dépôt.** Le socle frontend initial est intégré dans `develop` ; les travaux de persistance, de sécurité et de préparation au déploiement restent ouverts.
 
@@ -132,16 +132,16 @@ Signal de dépendances : l'installation npm a signalé 3 vulnérabilités (1 mod
 
 ## Historique des validations
 
-| Date            | Phase / livrable                                | Décision                                                                              |
-| --------------- | ----------------------------------------------- | ------------------------------------------------------------------------------------- |
-| 3 décembre 2026 | Phase 0 — Cadrage et gouvernance                | Validée par l'utilisateur                                                             |
-| 3 décembre 2026 | Phase 1 — Benchmark et positionnement           | Validée par l'utilisateur                                                             |
-| 3 décembre 2026 | Phase 2 — Architecture fonctionnelle            | Validée par l'utilisateur                                                             |
-| 3 décembre 2026 | Phase 3 — Design system et direction artistique | Validée par l'utilisateur                                                             |
-| 3 décembre 2026 | Phase 4 — Architecture pédagogique v0.1         | Validée par l'utilisateur, y compris ordre initial des modules et leçon modèle FND-02 |
-| 3 décembre 2026 | Dépôt GitHub et document de gouvernance         | Initialisation approuvée par l'utilisateur                                            |
-| 3 décembre 2026 | Phase 5 — Lancement de l'architecture technique | Lancement validé ; décisions techniques non encore approuvées                         |
-| 3 décembre 2026 | Architecture technique v0.1                     | Validée par l'utilisateur ; décisions T-01 à T-10 retenues comme référence            |
+| Date            | Phase / livrable                                | Décision                                                                                                                                             |
+| --------------- | ----------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 3 décembre 2026 | Phase 0 — Cadrage et gouvernance                | Validée par l'utilisateur                                                                                                                            |
+| 3 décembre 2026 | Phase 1 — Benchmark et positionnement           | Validée par l'utilisateur                                                                                                                            |
+| 3 décembre 2026 | Phase 2 — Architecture fonctionnelle            | Validée par l'utilisateur                                                                                                                            |
+| 3 décembre 2026 | Phase 3 — Design system et direction artistique | Validée par l'utilisateur                                                                                                                            |
+| 3 décembre 2026 | Phase 4 — Architecture pédagogique v0.1         | Validée par l'utilisateur, y compris ordre initial des modules et leçon modèle FND-02                                                                |
+| 3 décembre 2026 | Dépôt GitHub et document de gouvernance         | Initialisation approuvée par l'utilisateur                                                                                                           |
+| 3 décembre 2026 | Phase 5 — Lancement de l'architecture technique | Lancement validé ; décisions techniques non encore approuvées                                                                                        |
+| 3 décembre 2026 | Architecture technique v0.1                     | Validée par l'utilisateur ; décisions T-01 à T-10 retenues comme référence                                                                           |
 | 3 décembre 2026 | Socle technique initial                         | `package-lock.json` généré ; Prettier, ESLint, typecheck, tests unitaires, E2E et build réussis ; PR #1 fusionnée dans `develop` (commit `074ea107`) |
 
 ## Référentiel maître
