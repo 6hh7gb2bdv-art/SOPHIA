@@ -11,7 +11,7 @@
 
 ## 0. Objet et statut des décisions
 
-Ce document transforme le référentiel pédagogique de la *Feuille de route maître v1.0* en une architecture de programme exploitable pour concevoir les leçons, exercices, systèmes personnels et révisions de SOPHIA.
+Ce document transforme le référentiel pédagogique de la _Feuille de route maître v1.0_ en une architecture de programme exploitable pour concevoir les leçons, exercices, systèmes personnels et révisions de SOPHIA.
 
 Trois niveaux de statut sont utilisés :
 
@@ -39,11 +39,11 @@ La promesse centrale est une progression du débutant vers une pratique autonome
 
 ### 1.1 Les trois piliers
 
-| Pilier | Fonction pédagogique |
-|---|---|
-| Apprendre | Comprendre les principes, observer des démonstrations, pratiquer et valider des compétences. |
-| Construire | Créer des palais, des itinéraires, des dictionnaires et des systèmes personnels. |
-| Mémoriser | Encoder, restituer, s'entraîner, mesurer et réviser des contenus. |
+| Pilier     | Fonction pédagogique                                                                         |
+| ---------- | -------------------------------------------------------------------------------------------- |
+| Apprendre  | Comprendre les principes, observer des démonstrations, pratiquer et valider des compétences. |
+| Construire | Créer des palais, des itinéraires, des dictionnaires et des systèmes personnels.             |
+| Mémoriser  | Encoder, restituer, s'entraîner, mesurer et réviser des contenus.                            |
 
 Boucle pédagogique centrale : **apprendre → construire → mémoriser → réviser → réinvestir**.
 
@@ -54,6 +54,7 @@ Boucle pédagogique centrale : **apprendre → construire → mémoriser → ré
 La progression est organisée autour de compétences observables plutôt que du simple temps passé ou du nombre de leçons lues.
 
 Une compétence comporte :
+
 - un objectif observable ;
 - des prérequis ;
 - une explication ;
@@ -69,11 +70,11 @@ Une compétence ne doit pas être déclarée maîtrisée sur la seule base de la
 
 ### 2.2 Les quatre degrés d'apprentissage proposés
 
-| Degré | Description | Preuve attendue |
-|---|---|---|
-| Comprendre | L'apprenant explique le principe et reconnaît quand l'utiliser. | Explication ou identification correcte. |
-| Exécuter avec guidage | L'apprenant applique la méthode avec une démonstration, un exemple ou des indices. | Exercice guidé réussi. |
-| Exécuter seul | L'apprenant encode et restitue sans aide. | Rappel autonome, sans choix multiple ni indice. |
+| Degré                   | Description                                                                                         | Preuve attendue                                            |
+| ----------------------- | --------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| Comprendre              | L'apprenant explique le principe et reconnaît quand l'utiliser.                                     | Explication ou identification correcte.                    |
+| Exécuter avec guidage   | L'apprenant applique la méthode avec une démonstration, un exemple ou des indices.                  | Exercice guidé réussi.                                     |
+| Exécuter seul           | L'apprenant encode et restitue sans aide.                                                           | Rappel autonome, sans choix multiple ni indice.            |
 | Transférer et maintenir | L'apprenant choisit la méthode, l'adapte à un contenu réel et conserve la compétence dans le temps. | Réussite différée et application dans un contexte nouveau. |
 
 Ces degrés sont une grille pédagogique proposée. Ils ne constituent pas encore des seuils numériques de certification.
@@ -87,17 +88,19 @@ La taxonomie ci-dessous reprend les familles identifiées dans la feuille de rou
 **Objectif :** comprendre et manipuler les principes qui rendent les méthodes mnémotechniques utilisables.
 
 Contenus :
+
 - formation d'images mentales ;
 - association ;
 - exagération et caractère distinctif ;
 - mouvement et interaction ;
 - attention et observation ;
-- regroupement (*chunking*) ;
+- regroupement (_chunking_) ;
 - encodage et récupération ;
 - oubli et consolidation ;
 - rappel actif.
 
 Compétences attendues :
+
 - transformer une information abstraite en représentation mentale exploitable ;
 - produire une association claire et distinctive ;
 - distinguer encodage, reconnaissance et rappel ;
@@ -108,15 +111,17 @@ Compétences attendues :
 **Objectif :** apprendre à relier des éléments entre eux ou à des repères stables.
 
 Famille :
-- méthode des liens (*Link Method*) ;
+
+- méthode des liens (_Link Method_) ;
 - chaîne narrative ;
-- méthode de l'histoire (*Story Method*) ;
-- systèmes à crochets (*Peg Systems*) ;
-- système nombre-rime (*Number-Rhyme*) ;
-- système nombre-forme (*Number-Shape*) ;
-- alphabet à crochets (*Alphabet Peg*).
+- méthode de l'histoire (_Story Method_) ;
+- systèmes à crochets (_Peg Systems_) ;
+- système nombre-rime (_Number-Rhyme_) ;
+- système nombre-forme (_Number-Shape_) ;
+- alphabet à crochets (_Alphabet Peg_).
 
 Compétences attendues :
+
 - créer une séquence d'associations ;
 - préserver l'ordre d'une liste ;
 - retrouver les éléments à partir d'un repère ;
@@ -127,6 +132,7 @@ Compétences attendues :
 **Objectif :** construire un support spatial stable et l'utiliser pour encoder puis restituer des informations.
 
 Contenus :
+
 - principe de la méthode des loci ;
 - choix d'un lieu familier ou d'un environnement construit ;
 - construction d'un itinéraire ;
@@ -138,6 +144,7 @@ Contenus :
 - entretien, vérification et archivage des palais.
 
 Compétences attendues :
+
 - concevoir un palais exploitable ;
 - créer une suite de loci non ambigus ;
 - placer une association sur un locus ;
@@ -150,6 +157,7 @@ Compétences attendues :
 **Objectif :** convertir des nombres en représentations mémorisables selon des règles constantes.
 
 Contenus :
+
 - principe de conversion phonétique ;
 - Major System ;
 - correspondances consonantiques et voyelles de liaison ;
@@ -160,6 +168,7 @@ Contenus :
 - cohérence, ambiguïtés et récupération des correspondances.
 
 Compétences attendues :
+
 - appliquer une table de conversion donnée ;
 - convertir un nombre en mot ou image ;
 - créer et retrouver une entrée de dictionnaire ;
@@ -173,6 +182,7 @@ Compétences attendues :
 **Objectif :** construire des systèmes de conversion riches et réutilisables.
 
 Contenus :
+
 - Dominic System ;
 - principe Personne–Action–Objet (PAO) ;
 - PAO 00–99 ;
@@ -182,6 +192,7 @@ Contenus :
 - systèmes hybrides et variantes personnelles.
 
 Compétences attendues :
+
 - distinguer les règles de chaque système ;
 - créer, modifier et tester les correspondances ;
 - convertir une séquence selon un système défini ;
@@ -195,6 +206,7 @@ Compétences attendues :
 **Objectif :** développer précision et vitesse sur des formats d'épreuves comparables.
 
 Disciplines référencées :
+
 - nombres ;
 - cartes ;
 - nombres binaires ;
@@ -202,10 +214,11 @@ Disciplines référencées :
 - images abstraites ;
 - noms et visages ;
 - dates historiques ;
-- nombres prononcés (*spoken numbers*) ;
+- nombres prononcés (_spoken numbers_) ;
 - restitution chronométrée.
 
 Compétences attendues :
+
 - comprendre les règles d'une discipline ;
 - choisir et appliquer un encodage adapté ;
 - restituer selon les contraintes de temps et d'ordre ;
@@ -219,6 +232,7 @@ Les scores et classements ne doivent pas remplacer l'analyse de la précision, d
 **Objectif :** transférer les méthodes à des contenus choisis par l'apprenant.
 
 Domaines :
+
 - langues et vocabulaire ;
 - cours et études ;
 - histoire et chronologies ;
@@ -229,6 +243,7 @@ Domaines :
 - concepts et connaissances interconnectées.
 
 Compétences attendues :
+
 - analyser la structure du contenu ;
 - choisir une stratégie adaptée ;
 - distinguer faits isolés, séquences et réseaux de concepts ;
@@ -246,16 +261,16 @@ Elles servent à contextualiser les méthodes, pas à constituer une rubrique ce
 
 Les niveaux ci-dessous sont une organisation pédagogique proposée. Ils ne doivent pas être confondus avec un classement officiel ou une promesse de performance.
 
-| Niveau | Intitulé | Contenu dominant | Condition de progression |
-|---|---|---|---|
-| 0 | Initiation | Attention, image mentale, association, rappel actif. | Produire et restituer des associations simples. |
-| 1 | Fondations | Liens, chaînes, histoires, crochets élémentaires. | Mémoriser et restituer une séquence courte de façon autonome. |
-| 2 | Spatialisation | Loci, itinéraires, zones, premiers palais. | Construire un palais stable et restituer son contenu sans support. |
-| 3 | Encodage structuré | Nombre-rime, nombre-forme, alphabet, introduction au Major. | Appliquer une règle de conversion cohérente et retrouver ses entrées. |
-| 4 | Systèmes personnels | Dictionnaires, variantes, Dominic et introduction au PAO. | Construire un système personnel documenté et l'utiliser dans un test. |
-| 5 | Pratique avancée | PAO étendu, encodages combinés, Ben System, palais multiples. | Utiliser plusieurs systèmes de façon fiable et choisir entre eux. |
-| 6 | Performance | Disciplines compétitives, vitesse, précision, volume et stratégie. | Produire des résultats mesurables et reproductibles dans une discipline. |
-| 7 | Transfert expert | Études, langues, sciences, histoire, discours et savoirs complexes. | Concevoir une stratégie autonome et démontrer la rétention différée. |
+| Niveau | Intitulé            | Contenu dominant                                                    | Condition de progression                                                 |
+| ------ | ------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| 0      | Initiation          | Attention, image mentale, association, rappel actif.                | Produire et restituer des associations simples.                          |
+| 1      | Fondations          | Liens, chaînes, histoires, crochets élémentaires.                   | Mémoriser et restituer une séquence courte de façon autonome.            |
+| 2      | Spatialisation      | Loci, itinéraires, zones, premiers palais.                          | Construire un palais stable et restituer son contenu sans support.       |
+| 3      | Encodage structuré  | Nombre-rime, nombre-forme, alphabet, introduction au Major.         | Appliquer une règle de conversion cohérente et retrouver ses entrées.    |
+| 4      | Systèmes personnels | Dictionnaires, variantes, Dominic et introduction au PAO.           | Construire un système personnel documenté et l'utiliser dans un test.    |
+| 5      | Pratique avancée    | PAO étendu, encodages combinés, Ben System, palais multiples.       | Utiliser plusieurs systèmes de façon fiable et choisir entre eux.        |
+| 6      | Performance         | Disciplines compétitives, vitesse, précision, volume et stratégie.  | Produire des résultats mesurables et reproductibles dans une discipline. |
+| 7      | Transfert expert    | Études, langues, sciences, histoire, discours et savoirs complexes. | Concevoir une stratégie autonome et démontrer la rétention différée.     |
 
 ### 4.1 Règles de progression
 
@@ -270,38 +285,39 @@ Les niveaux ci-dessous sont une organisation pédagogique proposée. Ils ne doiv
 
 Cette matrice est un plan de programme initial. Les sources pédagogiques précises devront être renseignées et vérifiées avant publication de chaque leçon.
 
-| ID | Module | Objectif observable | Prérequis | Exercice principal | Preuve de maîtrise |
-|---|---|---|---|---|---|
-| FND-01 | Image mentale | Produire une image mentale distinctive à partir d'une information. | Aucun | Transformer des mots en images. | Rappel libre des éléments encodés. |
-| FND-02 | Association | Relier deux éléments par une interaction mémorable. | FND-01 | Créer des associations sur une liste. | Restituer les paires sans indice. |
-| FND-03 | Distinction et exagération | Rendre une image discriminable des autres. | FND-02 | Améliorer des associations ambiguës. | Comparer et rappeler sans confusion. |
-| FND-04 | Rappel actif | Récupérer une information sans la relire. | FND-01 | Rappel masqué. | Réponse libre enregistrée. |
-| ASS-01 | Méthode des liens | Enchaîner plusieurs éléments. | FND-01 à FND-04 | Encoder une liste ordonnée. | Restitution complète et ordonnée. |
-| ASS-02 | Chaîne narrative | Construire une histoire reliant une séquence. | ASS-01 | Créer puis rappeler une histoire. | Rappel autonome de la séquence. |
-| PEG-01 | Nombre-rime / nombre-forme | Associer des repères fixes à des nombres. | FND-02 | Apprendre puis tester une série de crochets. | Retrouver les éléments depuis les repères. |
-| LOC-01 | Principe des loci | Expliquer et appliquer le principe spatial. | FND-01 à FND-04 | Associer une liste à des lieux familiers. | Rappel par parcours mental. |
-| LOC-02 | Construire un itinéraire | Définir une suite de lieux distincts et ordonnés. | LOC-01 | Définir un premier parcours. | Parcours reproductible sans hésitation majeure. |
-| LOC-03 | Créer un palais | Organiser zones et loci. | LOC-02 | Créer un palais et y placer des éléments. | Palais conservé et réutilisable. |
-| LOC-04 | Rappel dans un palais | Restituer les éléments placés. | LOC-03 | Parcours masqué et rappel libre. | Restitution évaluée sans image-source. |
-| NUM-01 | Conversion numérique | Comprendre une règle de conversion. | FND-02 | Encoder des nombres simples. | Conversion aller-retour correcte. |
-| NUM-02 | Major System français | Appliquer un référentiel français documenté. | NUM-01 | Convertir des nombres et mots. | Cohérence des conversions et rappel. |
-| NUM-03 | Dictionnaire 00–99 | Construire un lexique personnel stable. | NUM-02 | Créer et réviser des entrées. | Retrouver une entrée et l'utiliser. |
-| SYS-01 | Dominic System | Comprendre et tester les règles Dominic. | Fondamentaux, NUM-01 | Construire des correspondances. | Conversion autonome sur un jeu de test. |
-| PAO-01 | Principe PAO | Comprendre la séparation personne/action/objet. | LOC-01, NUM-01 | Construire quelques associations PAO. | Décoder une séquence simple. |
-| PAO-02 | PAO 00–99 | Construire et utiliser un dictionnaire complet. | PAO-01, NUM-03 | Créer et tester les 100 entrées. | Rappel et conversion sur échantillons nouveaux. |
-| ADV-01 | Encodage hybride | Combiner plusieurs systèmes avec des règles explicites. | PAO-02 et systèmes maîtrisés | Encoder une séquence complexe. | Décodage fidèle et reproductible. |
-| COMP-01 | Nombres compétitifs | Mémoriser une séquence numérique sous contrainte. | NUM-02 ou système personnel | Session chronométrée. | Précision, complétude, temps mesurés. |
-| COMP-02 | Cartes | Appliquer un encodage à une séquence de cartes. | PAO ou autre système adapté | Session de cartes. | Score et erreurs vérifiables. |
-| COMP-03 | Mots et images | Encoder des items indépendants et les restituer. | FND, LOC ou système choisi | Session chronométrée. | Rappel libre et complétude. |
-| COMP-04 | Noms et visages | Associer des indices distinctifs à des identités présentées dans l'exercice. | FND-02 | Encodage puis rappel différé. | Restitution correcte des associations. |
-| APP-01 | Vocabulaire | Mémoriser une collection de mots et traductions. | FND, ASS ou LOC | Collection personnelle. | Rappel dans les deux sens si pertinent. |
-| APP-02 | Cours et concepts | Structurer un contenu de cours. | FND, ASS, LOC | Encoder un extrait structuré. | Restitution et vérification du sens. |
-| APP-03 | Chronologies | Mémoriser dates et ordre d'événements. | NUM et LOC | Construire une chronologie. | Dates et ordre restitués. |
-| APP-04 | Réseaux de connaissances | Relier des concepts interdépendants. | APP-02 | Construire un réseau de concepts. | Expliquer les liens sans support. |
+| ID      | Module                     | Objectif observable                                                          | Prérequis                    | Exercice principal                           | Preuve de maîtrise                              |
+| ------- | -------------------------- | ---------------------------------------------------------------------------- | ---------------------------- | -------------------------------------------- | ----------------------------------------------- |
+| FND-01  | Image mentale              | Produire une image mentale distinctive à partir d'une information.           | Aucun                        | Transformer des mots en images.              | Rappel libre des éléments encodés.              |
+| FND-02  | Association                | Relier deux éléments par une interaction mémorable.                          | FND-01                       | Créer des associations sur une liste.        | Restituer les paires sans indice.               |
+| FND-03  | Distinction et exagération | Rendre une image discriminable des autres.                                   | FND-02                       | Améliorer des associations ambiguës.         | Comparer et rappeler sans confusion.            |
+| FND-04  | Rappel actif               | Récupérer une information sans la relire.                                    | FND-01                       | Rappel masqué.                               | Réponse libre enregistrée.                      |
+| ASS-01  | Méthode des liens          | Enchaîner plusieurs éléments.                                                | FND-01 à FND-04              | Encoder une liste ordonnée.                  | Restitution complète et ordonnée.               |
+| ASS-02  | Chaîne narrative           | Construire une histoire reliant une séquence.                                | ASS-01                       | Créer puis rappeler une histoire.            | Rappel autonome de la séquence.                 |
+| PEG-01  | Nombre-rime / nombre-forme | Associer des repères fixes à des nombres.                                    | FND-02                       | Apprendre puis tester une série de crochets. | Retrouver les éléments depuis les repères.      |
+| LOC-01  | Principe des loci          | Expliquer et appliquer le principe spatial.                                  | FND-01 à FND-04              | Associer une liste à des lieux familiers.    | Rappel par parcours mental.                     |
+| LOC-02  | Construire un itinéraire   | Définir une suite de lieux distincts et ordonnés.                            | LOC-01                       | Définir un premier parcours.                 | Parcours reproductible sans hésitation majeure. |
+| LOC-03  | Créer un palais            | Organiser zones et loci.                                                     | LOC-02                       | Créer un palais et y placer des éléments.    | Palais conservé et réutilisable.                |
+| LOC-04  | Rappel dans un palais      | Restituer les éléments placés.                                               | LOC-03                       | Parcours masqué et rappel libre.             | Restitution évaluée sans image-source.          |
+| NUM-01  | Conversion numérique       | Comprendre une règle de conversion.                                          | FND-02                       | Encoder des nombres simples.                 | Conversion aller-retour correcte.               |
+| NUM-02  | Major System français      | Appliquer un référentiel français documenté.                                 | NUM-01                       | Convertir des nombres et mots.               | Cohérence des conversions et rappel.            |
+| NUM-03  | Dictionnaire 00–99         | Construire un lexique personnel stable.                                      | NUM-02                       | Créer et réviser des entrées.                | Retrouver une entrée et l'utiliser.             |
+| SYS-01  | Dominic System             | Comprendre et tester les règles Dominic.                                     | Fondamentaux, NUM-01         | Construire des correspondances.              | Conversion autonome sur un jeu de test.         |
+| PAO-01  | Principe PAO               | Comprendre la séparation personne/action/objet.                              | LOC-01, NUM-01               | Construire quelques associations PAO.        | Décoder une séquence simple.                    |
+| PAO-02  | PAO 00–99                  | Construire et utiliser un dictionnaire complet.                              | PAO-01, NUM-03               | Créer et tester les 100 entrées.             | Rappel et conversion sur échantillons nouveaux. |
+| ADV-01  | Encodage hybride           | Combiner plusieurs systèmes avec des règles explicites.                      | PAO-02 et systèmes maîtrisés | Encoder une séquence complexe.               | Décodage fidèle et reproductible.               |
+| COMP-01 | Nombres compétitifs        | Mémoriser une séquence numérique sous contrainte.                            | NUM-02 ou système personnel  | Session chronométrée.                        | Précision, complétude, temps mesurés.           |
+| COMP-02 | Cartes                     | Appliquer un encodage à une séquence de cartes.                              | PAO ou autre système adapté  | Session de cartes.                           | Score et erreurs vérifiables.                   |
+| COMP-03 | Mots et images             | Encoder des items indépendants et les restituer.                             | FND, LOC ou système choisi   | Session chronométrée.                        | Rappel libre et complétude.                     |
+| COMP-04 | Noms et visages            | Associer des indices distinctifs à des identités présentées dans l'exercice. | FND-02                       | Encodage puis rappel différé.                | Restitution correcte des associations.          |
+| APP-01  | Vocabulaire                | Mémoriser une collection de mots et traductions.                             | FND, ASS ou LOC              | Collection personnelle.                      | Rappel dans les deux sens si pertinent.         |
+| APP-02  | Cours et concepts          | Structurer un contenu de cours.                                              | FND, ASS, LOC                | Encoder un extrait structuré.                | Restitution et vérification du sens.            |
+| APP-03  | Chronologies               | Mémoriser dates et ordre d'événements.                                       | NUM et LOC                   | Construire une chronologie.                  | Dates et ordre restitués.                       |
+| APP-04  | Réseaux de connaissances   | Relier des concepts interdépendants.                                         | APP-02                       | Construire un réseau de concepts.            | Expliquer les liens sans support.               |
 
 ### 5.1 Priorisation pédagogique et produit
 
 **Socle MVP**
+
 - Fondamentaux.
 - Associations et méthode des liens.
 - Introduction aux loci.
@@ -311,6 +327,7 @@ Cette matrice est un plan de programme initial. Les sources pédagogiques préci
 - Introduction à la conversion numérique élémentaire uniquement après définition du référentiel français.
 
 **Après MVP — progression intermédiaire**
+
 - Familles de crochets plus complètes.
 - Major System et dictionnaire personnel.
 - Dominic System.
@@ -318,6 +335,7 @@ Cette matrice est un plan de programme initial. Les sources pédagogiques préci
 - Exercices plus riches et collections personnelles.
 
 **Long terme — avancé**
+
 - PAO 00–99 et extensions 000–999.
 - Ben System.
 - Encodages hybrides.
@@ -330,15 +348,15 @@ Cette priorisation respecte la distinction entre ambition complète du produit e
 
 La feuille de route définit les dimensions d'évaluation suivantes :
 
-| Dimension | Définition |
-|---|---|
-| Précision | Part des éléments correctement restitués. |
-| Complétude | Part des éléments retrouvés, en tenant compte des oublis et omissions. |
-| Ordre | Exactitude de la séquence lorsque l'ordre compte. |
-| Temps | Temps d'encodage et temps de restitution, mesurés séparément. |
-| Autonomie | Réponse sans indice, sans image-source et sans choix multiple. |
-| Rétention | Résultat après un délai, par exemple le lendemain, une semaine ou un mois. |
-| Confiance | Auto-évaluation facultative comparée au résultat réel. |
+| Dimension  | Définition                                                                 |
+| ---------- | -------------------------------------------------------------------------- |
+| Précision  | Part des éléments correctement restitués.                                  |
+| Complétude | Part des éléments retrouvés, en tenant compte des oublis et omissions.     |
+| Ordre      | Exactitude de la séquence lorsque l'ordre compte.                          |
+| Temps      | Temps d'encodage et temps de restitution, mesurés séparément.              |
+| Autonomie  | Réponse sans indice, sans image-source et sans choix multiple.             |
+| Rétention  | Résultat après un délai, par exemple le lendemain, une semaine ou un mois. |
+| Confiance  | Auto-évaluation facultative comparée au résultat réel.                     |
 
 ### 6.1 Typologie des tentatives
 
@@ -355,6 +373,7 @@ Chaque exercice doit préciser le type de rappel évalué :
 ### 6.2 Modèle de résultat
 
 Pour chaque tentative, enregistrer autant que pertinent :
+
 - nombre d'éléments attendus ;
 - nombre correct ;
 - omissions ;
@@ -381,6 +400,7 @@ Ne pas appliquer un seuil unique à une liste de mots, un palais, une séquence 
 La révision est déclenchée et ajustée selon la performance observée, et non uniquement selon la date de lecture d'une leçon.
 
 Le cycle attendu :
+
 1. apprentissage ;
 2. exercice initial ;
 3. rappel différé ;
@@ -403,14 +423,14 @@ Le temps peut être suivi séparément, mais ne doit pas compenser automatiqueme
 
 ### 7.3 États de compétence proposés
 
-| État | Sens | Action pédagogique |
-|---|---|---|
-| Non commencé | Aucun apprentissage ou test enregistré. | Proposer le prérequis ou la première leçon. |
-| En apprentissage | Le contenu a été vu, mais la preuve autonome est insuffisante. | Proposer un exercice guidé puis autonome. |
-| À réviser | Une tentative existe et une nouvelle récupération est due. | Placer dans la file de révision. |
-| Consolidation | Rappels autonomes réussis, rétention encore à confirmer. | Espacer progressivement les tests. |
-| Maîtrisé | Critères de la famille satisfaits sur plusieurs preuves, dont une différée. | Maintenir par révisions d'entretien. |
-| À reprendre | Oubli ou erreurs récurrentes observés. | Réactiver les explications et exercices ciblés. |
+| État             | Sens                                                                        | Action pédagogique                              |
+| ---------------- | --------------------------------------------------------------------------- | ----------------------------------------------- |
+| Non commencé     | Aucun apprentissage ou test enregistré.                                     | Proposer le prérequis ou la première leçon.     |
+| En apprentissage | Le contenu a été vu, mais la preuve autonome est insuffisante.              | Proposer un exercice guidé puis autonome.       |
+| À réviser        | Une tentative existe et une nouvelle récupération est due.                  | Placer dans la file de révision.                |
+| Consolidation    | Rappels autonomes réussis, rétention encore à confirmer.                    | Espacer progressivement les tests.              |
+| Maîtrisé         | Critères de la famille satisfaits sur plusieurs preuves, dont une différée. | Maintenir par révisions d'entretien.            |
+| À reprendre      | Oubli ou erreurs récurrentes observés.                                      | Réactiver les explications et exercices ciblés. |
 
 Ces états sont une proposition de modélisation. Leur logique exacte et les intervalles seront spécifiés et testés lors de la conception du moteur de révision.
 
@@ -478,6 +498,7 @@ L'application présente plusieurs paires de mots. L'apprenant crée une scène p
 L'application présente une nouvelle série de paires. L'apprenant encode sans exemple préconstruit, puis effectue un rappel masqué.
 
 **Erreurs fréquentes**
+
 - juxtaposer deux objets sans interaction ;
 - produire une scène trop banale ou peu distinctive ;
 - oublier un des deux éléments ;
@@ -500,24 +521,24 @@ Les sources de référence spécifiques à la méthode devront être sélectionn
 
 La terminologie française doit être utilisée dans l'interface. Le terme anglais ou original peut être affiché entre parenthèses lors de la première occurrence ou dans une fiche de référence.
 
-| Terme français recommandé | Terme anglais / original | Note |
-|---|---|---|
-| Méthode des loci | Method of loci | « Locus » au singulier, « loci » au pluriel. |
-| Palais de mémoire | Memory palace | Support spatial organisé en zones et loci. |
-| Lieu / emplacement mnésique | Locus | Emplacement stable dans un parcours. |
-| Itinéraire / parcours | Route | Séquence ordonnée de loci. |
-| Méthode des liens | Link Method | Association séquentielle. |
-| Système à crochets | Peg System | Repères fixes associés à des éléments. |
-| Système nombre-rime | Number-Rhyme | Crochets fondés sur des rimes. |
-| Système nombre-forme | Number-Shape | Crochets fondés sur des ressemblances visuelles. |
-| Système majeur | Major System | Système de conversion phonétique des nombres. |
-| Système Dominic | Dominic System | Système de conversion associé à des personnes et actions. |
-| Personne–Action–Objet | Person–Action–Object (PAO) | Trois catégories distinctes d'encodage. |
-| Rappel actif | Active recall | Tentative de récupération sans simple relecture. |
-| Répétition espacée | Spaced repetition | Révisions réparties dans le temps. |
-| Rappel libre | Free recall | Restitution sans indice. |
-| Rappel indicé | Cued recall | Restitution à partir d'un indice. |
-| Reconnaissance | Recognition | Identification parmi des options ou stimuli. |
+| Terme français recommandé   | Terme anglais / original   | Note                                                      |
+| --------------------------- | -------------------------- | --------------------------------------------------------- |
+| Méthode des loci            | Method of loci             | « Locus » au singulier, « loci » au pluriel.              |
+| Palais de mémoire           | Memory palace              | Support spatial organisé en zones et loci.                |
+| Lieu / emplacement mnésique | Locus                      | Emplacement stable dans un parcours.                      |
+| Itinéraire / parcours       | Route                      | Séquence ordonnée de loci.                                |
+| Méthode des liens           | Link Method                | Association séquentielle.                                 |
+| Système à crochets          | Peg System                 | Repères fixes associés à des éléments.                    |
+| Système nombre-rime         | Number-Rhyme               | Crochets fondés sur des rimes.                            |
+| Système nombre-forme        | Number-Shape               | Crochets fondés sur des ressemblances visuelles.          |
+| Système majeur              | Major System               | Système de conversion phonétique des nombres.             |
+| Système Dominic             | Dominic System             | Système de conversion associé à des personnes et actions. |
+| Personne–Action–Objet       | Person–Action–Object (PAO) | Trois catégories distinctes d'encodage.                   |
+| Rappel actif                | Active recall              | Tentative de récupération sans simple relecture.          |
+| Répétition espacée          | Spaced repetition          | Révisions réparties dans le temps.                        |
+| Rappel libre                | Free recall                | Restitution sans indice.                                  |
+| Rappel indicé               | Cued recall                | Restitution à partir d'un indice.                         |
+| Reconnaissance              | Recognition                | Identification parmi des options ou stimuli.              |
 
 Les traductions peuvent être ajustées si une terminologie française plus précise est retenue. Toute modification devra être cohérente dans les leçons, l'interface et les données.
 
@@ -526,6 +547,7 @@ Les traductions peuvent être ajustées si une terminologie française plus pré
 La feuille de route exige une source pour chaque leçon. La présente architecture ne remplace pas la recherche bibliographique.
 
 Pour chaque leçon :
+
 - identifier les sources primaires ou ouvrages de référence pertinents ;
 - vérifier l'exactitude des règles décrites ;
 - distinguer méthode historique, variante, système moderne et format compétitif ;
@@ -568,6 +590,7 @@ Les anecdotes historiques restent secondaires. Les exercices et critères de ma�
 ### Jalon de validation
 
 Conformément à la feuille de route maître v1.0, la Phase 4 peut être clôturée lorsque :
+
 1. l'ordre des premiers modules est validé ;
 2. une leçon modèle est examinée et jugée suffisamment claire et testable ;
 3. la matrice pédagogique est approuvée.
@@ -597,6 +620,6 @@ La Phase 5 — Architecture technique et dépôt — ne doit pas commencer avant
 
 ---
 
-**Référence de fond :** *Feuille de route maître — Application d'art de la mémoire*, version 1.0, 3 décembre 2026, notamment le référentiel pédagogique (section 4), la définition du MVP (section 5), les phases 4 et 5, et les critères de maîtrise et de révision.
+**Référence de fond :** _Feuille de route maître — Application d'art de la mémoire_, version 1.0, 3 décembre 2026, notamment le référentiel pédagogique (section 4), la définition du MVP (section 5), les phases 4 et 5, et les critères de maîtrise et de révision.
 
 **Fin du document.**

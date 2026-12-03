@@ -7,6 +7,7 @@ Dernière mise à jour : 3 décembre 2026
 SOPHIA est un projet indépendant. Son dépôt GitHub ne doit pas être mélangé avec INES-OS, LifeOS ou tout autre projet.
 
 Règles de conduite :
+
 - Identifier la phase active à chaque reprise.
 - Distinguer les décisions validées des propositions.
 - Produire un livrable principal par session.
@@ -33,15 +34,15 @@ Boucle centrale visée pour le MVP : apprendre → construire → mémoriser →
 
 ## État des phases
 
-| Phase | Intitulé | État |
-|---|---|---|
-| 0 | Cadrage et gouvernance | Validée |
-| 1 | Benchmark et positionnement | Validée |
-| 2 | Architecture fonctionnelle | Validée |
-| 3 | Design system et direction artistique | Validée |
-| 4 | Architecture pédagogique | Validée le 3 décembre 2026 |
-| 5 | Architecture technique et dépôt | Active — lancement validé le 3 décembre 2026 |
-| 6–10 | Construction MVP, extension, stabilisation et publication | À venir |
+| Phase | Intitulé                                                  | État                                         |
+| ----- | --------------------------------------------------------- | -------------------------------------------- |
+| 0     | Cadrage et gouvernance                                    | Validée                                      |
+| 1     | Benchmark et positionnement                               | Validée                                      |
+| 2     | Architecture fonctionnelle                                | Validée                                      |
+| 3     | Design system et direction artistique                     | Validée                                      |
+| 4     | Architecture pédagogique                                  | Validée le 3 décembre 2026                   |
+| 5     | Architecture technique et dépôt                           | Active — lancement validé le 3 décembre 2026 |
+| 6–10  | Construction MVP, extension, stabilisation et publication | À venir                                      |
 
 **Phase active : Phase 5 — Architecture technique et dépôt.**
 
@@ -64,6 +65,7 @@ Navigation mobile : destinations fréquentes dans la barre inférieure et accès
 Les captures de l'application INES-OS sont une référence esthétique uniquement, et non une référence fonctionnelle.
 
 Direction visuelle acceptée :
+
 - Interface sombre, bleu nuit.
 - Accent cyan.
 - Or en accent secondaire.
@@ -72,6 +74,7 @@ Direction visuelle acceptée :
 - Navigation persistante et adaptation mobile/desktop.
 
 Palette de départ issue de la transcription de la référence visuelle (à ne pas considérer comme tokens finaux détaillés) :
+
 - Fond : #050914
 - Surface : #0B1426
 - Surface élevée : #101C32
@@ -103,6 +106,7 @@ Hors MVP initial : PAO 00–99 complet, bibliothèques exhaustives et dictionnai
 **Objectif :** définir un socle technique propre, testable et indépendant.
 
 Travaux prévus par la feuille de route maître :
+
 1. Documenter le README du dépôt.
 2. Définir les branches main, développement et fonctionnalités.
 3. Configurer lint, vérification de types, tests et build dans GitHub Actions.
@@ -122,16 +126,16 @@ Les décisions d'architecture v0.1 sont validées. Le développement du socle pe
 
 ## Historique des validations
 
-| Date | Phase / livrable | Décision |
-|---|---|---|
-| 3 décembre 2026 | Phase 0 — Cadrage et gouvernance | Validée par l'utilisateur |
-| 3 décembre 2026 | Phase 1 — Benchmark et positionnement | Validée par l'utilisateur |
-| 3 décembre 2026 | Phase 2 — Architecture fonctionnelle | Validée par l'utilisateur |
-| 3 décembre 2026 | Phase 3 — Design system et direction artistique | Validée par l'utilisateur |
-| 3 décembre 2026 | Phase 4 — Architecture pédagogique v0.1 | Validée par l'utilisateur, y compris ordre initial des modules et leçon modèle FND-02 |
-| 3 décembre 2026 | Dépôt GitHub et document de gouvernance | Initialisation approuvée par l'utilisateur |
-| 3 décembre 2026 | Phase 5 — Lancement de l'architecture technique | Lancement validé ; décisions techniques non encore approuvées |
-| 3 décembre 2026 | Architecture technique v0.1 | Validée par l'utilisateur ; décisions T-01 à T-10 retenues comme référence |
+| Date            | Phase / livrable                                | Décision                                                                              |
+| --------------- | ----------------------------------------------- | ------------------------------------------------------------------------------------- |
+| 3 décembre 2026 | Phase 0 — Cadrage et gouvernance                | Validée par l'utilisateur                                                             |
+| 3 décembre 2026 | Phase 1 — Benchmark et positionnement           | Validée par l'utilisateur                                                             |
+| 3 décembre 2026 | Phase 2 — Architecture fonctionnelle            | Validée par l'utilisateur                                                             |
+| 3 décembre 2026 | Phase 3 — Design system et direction artistique | Validée par l'utilisateur                                                             |
+| 3 décembre 2026 | Phase 4 — Architecture pédagogique v0.1         | Validée par l'utilisateur, y compris ordre initial des modules et leçon modèle FND-02 |
+| 3 décembre 2026 | Dépôt GitHub et document de gouvernance         | Initialisation approuvée par l'utilisateur                                            |
+| 3 décembre 2026 | Phase 5 — Lancement de l'architecture technique | Lancement validé ; décisions techniques non encore approuvées                         |
+| 3 décembre 2026 | Architecture technique v0.1                     | Validée par l'utilisateur ; décisions T-01 à T-10 retenues comme référence            |
 
 ## Référentiel maître
 
