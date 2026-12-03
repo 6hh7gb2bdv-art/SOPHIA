@@ -1,0 +1,70 @@
+# SOPHIA
+
+Application web indépendante pour apprendre et pratiquer l'art de la mémoire.
+
+## Statut
+
+Le dépôt contient le socle frontend initial de SOPHIA. Les parcours fonctionnels de l'Académie, des palais, des systèmes mnémotechniques, de l'entraînement et des révisions seront ajoutés par étapes selon les documents de référence dans `docs/`.
+
+## Stack
+
+- React
+- TypeScript strict
+- Vite
+- React Router
+- CSS natif et variables CSS
+- Vitest et Testing Library
+- Playwright
+- ESLint et Prettier
+- GitHub Actions
+
+## Prérequis
+
+- Node.js 22 ou version ultérieure
+- npm
+
+## Développement
+
+```bash
+npm ci
+npm run dev
+```
+
+## Vérifications
+
+```bash
+npm run format:check
+npm run lint
+npm run typecheck
+npm test
+npm run build
+```
+
+Les tests navigateur utilisent Playwright :
+
+```bash
+npx playwright install
+npm run test:e2e
+```
+
+## Branches
+
+- `main` : branche stable.
+- `develop` : intégration des fonctionnalités.
+- `feature/<nom>` : nouvelle fonctionnalité issue de `develop`.
+- `fix/<nom>` : correction.
+- `docs/<nom>` : documentation.
+
+## Configuration
+
+Copier `.env.example` vers `.env.local` au besoin. Aucun secret privilégié ne doit être exposé au navigateur.
+
+## Documentation de référence
+
+- [État du projet](docs/PROJECT_STATE.md)
+- [Architecture pédagogique](docs/PEDAGOGICAL_ARCHITECTURE_v0.1.md)
+- [Architecture technique](docs/TECHNICAL_ARCHITECTURE_v0.1.md)
+
+## Hébergement
+
+Aucun hébergement de production n'est configuré dans ce commit. Le fournisseur frontend sera choisi avant le déploiement.
