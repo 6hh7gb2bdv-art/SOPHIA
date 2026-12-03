@@ -1,0 +1,18 @@
+:root {
+  color-scheme: dark;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --color-background: #050914;
+  --color-surface: #0b1426;
+  --color-surface-raised: #101c32;
+  --color-accent: #00d5f5;
+  --color-accent-secondary: #ffd34d;
+  --color-text: #edf4ff;
+  --color-text-muted: #8da4c7;
+  --color-border: #12384d;
+  --radius-card: 22px;
+  --radius-control: 12px;
+  --page-max-width: 1240px;
+  --sidebar-width: 264px;
+}
