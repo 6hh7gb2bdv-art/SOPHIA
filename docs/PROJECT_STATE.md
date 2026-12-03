@@ -41,10 +41,10 @@ Boucle centrale visée pour le MVP : apprendre → construire → mémoriser →
 | 2     | Architecture fonctionnelle                                | Validée                                      |
 | 3     | Design system et direction artistique                     | Validée                                      |
 | 4     | Architecture pédagogique                                  | Validée le 3 décembre 2026                   |
-| 5     | Architecture technique et dépôt                           | Active — lancement validé le 3 décembre 2026 |
+| 5     | Architecture technique et dépôt                           | Active — socle frontend intégré ; persistance et sécurité à implémenter |
 | 6–10  | Construction MVP, extension, stabilisation et publication | À venir                                      |
 
-**Phase active : Phase 5 — Architecture technique et dépôt.**
+**Phase active : Phase 5 — Architecture technique et dépôt.** Le socle frontend initial est intégré dans `develop` ; les travaux de persistance, de sécurité et de préparation au déploiement restent ouverts.
 
 La Phase 4 est clôturée : l'utilisateur a explicitement validé l'architecture pédagogique v0.1, y compris l'ordre initial des modules et la leçon modèle FND-02. Le document est conservé dans `docs/PEDAGOGICAL_ARCHITECTURE_v0.1.md`.
 
@@ -122,7 +122,13 @@ La feuille de route mentionne React, TypeScript et Vite comme piste de socle ; c
 
 **Jalon de sortie :** valider le socle technique, le build, les routes, les tokens, les tests et la stratégie de persistance avant d'ajouter les fonctions métier.
 
-Les décisions d'architecture v0.1 sont validées. Le développement du socle peut être engagé selon l'ordre d'implémentation documenté, sans considérer les critères de sortie de Phase 5 comme déjà accomplis. Aucun déploiement n'est réputé réalisé.
+Les décisions d'architecture v0.1 sont validées et le socle frontend est maintenant exécuté et intégré. La PR #1 (`feature/technical-foundation` → `develop`) a été fusionnée le 3 décembre 2026 par squash, commit `074ea107d40838e225b60f2b352bbd700bf9cb21`.
+
+Éléments exécutés et vérifiés sur GitHub Actions : React + TypeScript strict + Vite, React Router, shell responsive et routes de base, tokens CSS, `package-lock.json` (lockfileVersion 3), installation reproductible `npm ci`, Prettier, ESLint, TypeScript typecheck, tests unitaires Vitest, tests E2E Playwright desktop/mobile et build de production. La CI sur le commit d'intégration `074ea107d40838e225b60f2b352bbd700bf9cb21` a réussi.
+
+Points encore ouverts pour sortir de Phase 5 : implémentation du backend Supabase, migrations initiales, authentification, politiques RLS et tests d'isolation entre utilisateurs ; choix du fournisseur d'hébergement frontend ; préparation des environnements preview/production. Aucun déploiement n'est réputé réalisé.
+
+Signal de dépendances : l'installation npm a signalé 3 vulnérabilités (1 modérée, 2 critiques). Leur détail et leur remédiation restent à examiner ; aucune mise à jour forcée de dépendances n'a été appliquée.
 
 ## Historique des validations
 
@@ -136,6 +142,7 @@ Les décisions d'architecture v0.1 sont validées. Le développement du socle pe
 | 3 décembre 2026 | Dépôt GitHub et document de gouvernance         | Initialisation approuvée par l'utilisateur                                            |
 | 3 décembre 2026 | Phase 5 — Lancement de l'architecture technique | Lancement validé ; décisions techniques non encore approuvées                         |
 | 3 décembre 2026 | Architecture technique v0.1                     | Validée par l'utilisateur ; décisions T-01 à T-10 retenues comme référence            |
+| 3 décembre 2026 | Socle technique initial                         | `package-lock.json` généré ; Prettier, ESLint, typecheck, tests unitaires, E2E et build réussis ; PR #1 fusionnée dans `develop` (commit `074ea107`) |
 
 ## Référentiel maître
 
