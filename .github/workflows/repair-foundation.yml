@@ -8,6 +8,8 @@ on:
       - .github/workflows/repair-foundation.yml
       - vitest.config.ts
       - src/shared/styles/tokens.test.ts
+      - playwright.config.ts
+      - tests/e2e/navigation.spec.ts
 
 permissions:
   contents: write
