@@ -26,7 +26,7 @@ Le dépôt contient le socle frontend initial de SOPHIA. Les parcours fonctionne
 ## Développement
 
 ```bash
-npm ci
+npm install
 npm run dev
 ```
 
