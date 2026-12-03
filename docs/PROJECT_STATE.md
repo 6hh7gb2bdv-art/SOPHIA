@@ -40,7 +40,7 @@ Boucle centrale visée pour le MVP : apprendre → construire → mémoriser →
 | 2 | Architecture fonctionnelle | Validée |
 | 3 | Design system et direction artistique | Validée |
 | 4 | Architecture pédagogique | Validée le 3 décembre 2026 |
-| 5 | Architecture technique et dépôt | Active |
+| 5 | Architecture technique et dépôt | Active — lancement validé le 3 décembre 2026 |
 | 6–10 | Construction MVP, extension, stabilisation et publication | À venir |
 
 **Phase active : Phase 5 — Architecture technique et dépôt.**
@@ -112,6 +112,8 @@ Travaux prévus par la feuille de route maître :
 
 La feuille de route mentionne React, TypeScript et Vite comme piste de socle ; ce choix reste à confirmer explicitement avant implémentation.
 
+**Lancement de Phase 5 validé le 3 décembre 2026.** Cette validation autorise la préparation du dossier d'architecture technique v0.1 ; elle ne vaut pas validation anticipée des choix techniques qui y seront proposés.
+
 **Livrable unique à produire en premier :** dossier d'architecture technique v0.1, avec décisions motivées sur stack, structure logique, persistance, hébergement, modèle de données, sécurité, stratégie de tests et organisation Git.
 
 **Jalon de sortie :** valider le socle technique, le build, les routes, les tokens, les tests et la stratégie de persistance avant d'ajouter les fonctions métier.
@@ -128,6 +130,7 @@ Aucun code applicatif ne doit être développé tant que les décisions de cette
 | 3 décembre 2026 | Phase 3 — Design system et direction artistique | Validée par l'utilisateur |
 | 3 décembre 2026 | Phase 4 — Architecture pédagogique v0.1 | Validée par l'utilisateur, y compris ordre initial des modules et leçon modèle FND-02 |
 | 3 décembre 2026 | Dépôt GitHub et document de gouvernance | Initialisation approuvée par l'utilisateur |
+| 3 décembre 2026 | Phase 5 — Lancement de l'architecture technique | Lancement validé ; décisions techniques non encore approuvées |
 
 ## Référentiel maître
 
