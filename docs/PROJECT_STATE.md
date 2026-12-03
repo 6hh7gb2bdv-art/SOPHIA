@@ -114,7 +114,9 @@ La feuille de route mentionne React, TypeScript et Vite comme piste de socle ; c
 
 **Lancement de Phase 5 validé le 3 décembre 2026.** Cette validation autorise la préparation du dossier d'architecture technique v0.1 ; elle ne vaut pas validation anticipée des choix techniques qui y seront proposés.
 
-**Livrable unique à produire en premier :** dossier d'architecture technique v0.1, avec décisions motivées sur stack, structure logique, persistance, hébergement, modèle de données, sécurité, stratégie de tests et organisation Git.
+**Livrable principal produit :** `docs/TECHNICAL_ARCHITECTURE_v0.1.md` — première proposition couvrant stack, structure logique, persistance, hébergement, modèle de données, sécurité, tests et organisation Git. Document soumis à validation ; aucune décision technique n'est considérée comme approuvée à ce stade.
+
+**Décisions ouvertes :** T-01 à T-10 sont listées dans le dossier et restent en attente de validation explicite.
 
 **Jalon de sortie :** valider le socle technique, le build, les routes, les tokens, les tests et la stratégie de persistance avant d'ajouter les fonctions métier.
 
@@ -131,6 +133,7 @@ Aucun code applicatif ne doit être développé tant que les décisions de cette
 | 3 décembre 2026 | Phase 4 — Architecture pédagogique v0.1 | Validée par l'utilisateur, y compris ordre initial des modules et leçon modèle FND-02 |
 | 3 décembre 2026 | Dépôt GitHub et document de gouvernance | Initialisation approuvée par l'utilisateur |
 | 3 décembre 2026 | Phase 5 — Lancement de l'architecture technique | Lancement validé ; décisions techniques non encore approuvées |
+| 3 décembre 2026 | Architecture technique v0.1 | Proposition créée et déposée ; en attente de validation |
 
 ## Référentiel maître
 
