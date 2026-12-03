@@ -134,7 +134,7 @@ Gouvernance GitHub : inspection du dépôt le 3 décembre 2026 ; les branches `m
 
 ## Historique des validations
 
-| Date            | Phase / livrable                                | Décision                                                                                                                                             |
+| Date | Phase / livrable | Décision |
 | --------------- | ----------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 3 décembre 2026 | Phase 0 — Cadrage et gouvernance | Validée par l'utilisateur |
 | 3 décembre 2026 | Phase 1 — Benchmark et positionnement | Validée par l'utilisateur |
