@@ -126,7 +126,7 @@ Les décisions d'architecture v0.1 sont validées et le socle frontend est maint
 
 Éléments exécutés et vérifiés sur GitHub Actions : React + TypeScript strict + Vite, React Router, shell responsive et routes de base, tokens CSS, `package-lock.json` (lockfileVersion 3), installation reproductible `npm ci`, Prettier, ESLint, TypeScript typecheck, tests unitaires Vitest, tests E2E Playwright desktop/mobile et build de production. La CI sur le commit d'intégration `074ea107d40838e225b60f2b352bbd700bf9cb21` a réussi.
 
-Points encore ouverts pour sortir de Phase 5 : implémentation du backend Supabase, migrations initiales, authentification, politiques RLS et tests d'isolation entre utilisateurs ; choix du fournisseur d'hébergement frontend ; préparation des environnements preview/production. Aucun déploiement n'est réputé réalisé.
+Socle Supabase initial préparé dans `supabase/migrations/` : profils, palais, zones, loci, éléments mémorisables, placements, RLS et bucket privé ; client TypeScript typé ajouté. Restent l'exécution réelle de la migration dans un projet Supabase de développement, la vérification des politiques avec deux comptes, le câblage de l'authentification et des dépôts de données, le choix du fournisseur d'hébergement frontend et la préparation preview/production. Aucun déploiement ni aucune migration distante ne sont réputés réalisés.
 
 Audit des dépendances : un signal npm antérieur indiquait 3 vulnérabilités (1 modérée, 2 critiques). Leur inventaire exact et leur remédiation restent à faire ; aucune mise à jour automatique ou forcée n'a été appliquée. Cet audit doit être exécuté et documenté avant clôture de Phase 5.
 
