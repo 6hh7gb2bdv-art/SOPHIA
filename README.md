@@ -13,6 +13,7 @@ Le dépôt contient le socle frontend initial de SOPHIA, intégré dans `develop
 - Vite
 - React Router
 - CSS natif et variables CSS
+- Supabase (PostgreSQL, Auth et Storage)
 - Vitest et Testing Library
 - Playwright
 - ESLint et Prettier
@@ -60,6 +61,20 @@ npm run test:e2e
 ## Configuration
 
 Copier `.env.example` vers `.env.local` au besoin. Aucun secret privilégié ne doit être exposé au navigateur.
+
+## Supabase — préparation locale
+
+Le schéma initial et ses politiques d'accès sont versionnés dans `supabase/migrations/`. Pour préparer un projet Supabase local :
+
+```bash
+npx supabase init
+npx supabase start
+npx supabase db reset
+```
+
+Configurer les variables publiques de `.env.local` à partir de `.env.example`. Ne jamais stocker de clé `service_role` dans les variables `VITE_` ou dans le frontend. Le client typé se trouve dans `src/data/supabase/client.ts` ; il reste désactivé tant que l'URL et la clé publique ne sont pas présentes.
+
+Le dépôt ne contient pas encore d'identifiants d'un projet Supabase hébergé. La migration distante, l'authentification réelle et les tests RLS entre deux comptes doivent être effectués dans un projet de développement avant activation en production.
 
 ## Documentation de référence
 
