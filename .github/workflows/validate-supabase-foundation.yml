@@ -20,21 +20,8 @@ jobs:
         with:
           node-version: 22.23.5
           cache: npm
-      - name: Refresh lockfile
-        run: npm install --package-lock-only
-      - name: Commit refreshed lockfile before clean install
-        run: |
-          if ! git diff --quiet -- package-lock.json; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add package-lock.json
-            git commit -m "chore: sync lockfile with validated dependencies"
-            git push
-          fi
       - name: Install dependencies
         run: npm ci
-      - name: Format source documents
-        run: npx prettier --write docs/PROJECT_STATE.md docs/TECHNICAL_ARCHITECTURE_v0.1.md README.md src/data/supabase/client.ts src/data/supabase/database.types.ts src/vite-env.d.ts package.json
       - name: Check formatting
         run: npm run format:check
       - name: Lint
@@ -59,12 +46,3 @@ jobs:
         run: supabase start
       - name: Apply migrations and reset database
         run: supabase db reset
-      - name: Commit lockfile and formatter changes
-        run: |
-          if ! git diff --quiet -- package-lock.json docs/PROJECT_STATE.md docs/TECHNICAL_ARCHITECTURE_v0.1.md README.md src; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add package-lock.json docs/PROJECT_STATE.md docs/TECHNICAL_ARCHITECTURE_v0.1.md README.md src
-            git commit -m "chore: refresh dependencies and format Supabase foundation"
-            git push
-          fi
