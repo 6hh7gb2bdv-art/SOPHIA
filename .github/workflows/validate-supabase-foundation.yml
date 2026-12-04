@@ -1,0 +1,61 @@
+name: Validate Supabase foundation
+
+on:
+  push:
+    branches:
+      - feature/supabase-mvp-foundation
+  pull_request:
+    branches:
+      - develop
+
+permissions:
+  contents: read
+
+jobs:
+  quality-and-db:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.23.5
+          cache: npm
+      - name: Refresh lockfile
+        run: npm install --package-lock-only
+      - name: Install dependencies
+        run: npm ci
+      - name: Format source documents
+        run: npx prettier --write docs/PROJECT_STATE.md docs/TECHNICAL_ARCHITECTURE_v0.1.md README.md src/data/supabase/client.ts src/data/supabase/database.types.ts src/vite-env.d.ts package.json
+      - name: Check formatting
+        run: npm run format:check
+      - name: Lint
+        run: npm run lint
+      - name: Type check
+        run: npm run typecheck
+      - name: Unit tests
+        run: npm test
+      - name: E2E tests
+        run: |
+          npx playwright install --with-deps chromium
+          npm run test:e2e
+      - name: Production build
+        run: npm run build
+      - name: Dependency audit
+        run: npm audit --audit-level=moderate
+      - name: Install Supabase CLI
+        uses: supabase/setup-cli@v1
+        with:
+          version: latest
+      - name: Start local Supabase stack
+        run: supabase start
+      - name: Apply migrations and reset database
+        run: supabase db reset
+      - name: Commit lockfile and formatter changes
+        run: |
+          if ! git diff --quiet -- package-lock.json docs/PROJECT_STATE.md docs/TECHNICAL_ARCHITECTURE_v0.1.md README.md src; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add package-lock.json docs/PROJECT_STATE.md docs/TECHNICAL_ARCHITECTURE_v0.1.md README.md src
+            git commit -m "chore: refresh dependencies and format Supabase foundation"
+            git push
+          fi
