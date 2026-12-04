@@ -196,7 +196,9 @@ Si Supabase est retenu :
 
 Si le prototype local est retenu, les données restent sur l'appareil et sont exposées aux risques de perte liés à l'appareil/navigateur ; le produit doit signaler clairement l'absence de sauvegarde distante.
 
-Les secrets de développement sont dans les variables d'environnement, jamais dans Git. `.env.example` ne contient que des noms de variables et des valeurs fictives.
+Les secrets de développement sont dans les variables d'environnement, jamais dans Git. `.env.example` ne contient que les variables publiques du navigateur (`VITE_SUPABASE_URL` et `VITE_SUPABASE_ANON_KEY`) ; aucune clé `service_role` ou autre secret privilégié ne doit être exposé au client.
+
+Le schéma initial versionné est dans `supabase/migrations/`. Il isole les données via `owner_id`, des clés étrangères composées et des politiques RLS. Le bucket `sophia-private` est privé et exige un chemin dont le premier segment est l'UUID du propriétaire. La migration doit être appliquée et testée dans un projet Supabase de développement avant toute utilisation réelle.
 
 ## 9. Hébergement
 
